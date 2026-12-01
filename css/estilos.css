@@ -1,0 +1,47 @@
+/* ==========================================================
+   estilos.css · Diseño de la página y de las tarjetas
+   ========================================================== */
+
+/* Tokens: cambia aquí tus colores y tipografía */
+:root {
+  --fondo: #f4f1ea;
+  --texto: #1d2433;
+  --acento: #c4512b;
+  --tarjeta: #ffffff;
+  --radio: 14px;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+.cabecera { padding: 2rem 1.25rem; background: var(--texto); color: var(--fondo); }
+.cabecera h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 2.8rem); }
+.cabecera p { margin: .3rem 0 0; opacity: .8; }
+
+.contenedor { width: min(100% - 2.5rem, 1100px); margin-inline: auto; padding-block: 1.5rem; }
+.estado { color: var(--acento); font-style: italic; min-height: 1.6em; }
+
+/* Rejilla de tarjetas: tantas columnas como quepan, sin media queries */
+.rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1.25rem; }
+
+/* Tarjeta: la crea main.js con la clase "tarjeta" */
+.tarjeta {
+  background: var(--tarjeta);
+  border-radius: var(--radio);
+  padding: 1rem 1.2rem;
+  border-top: 5px solid var(--acento);
+  box-shadow: 0 4px 14px rgb(0 0 0 / .06);
+}
+.tarjeta h2 { margin: 0 0 .4rem; font-size: 1.25rem; }
+.tarjeta p { margin: .2rem 0; }
+
+/* Etiquetas: para la propiedad que es un array */
+.etiquetas { font-size: .85rem; color: var(--acento); font-weight: 600; }
+
+.pie { text-align: center; padding: 1.5rem; font-size: .9rem; opacity: .7; }

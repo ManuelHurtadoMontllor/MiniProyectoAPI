@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi colección</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- defer: main.js se ejecuta cuando el HTML ya está cargado,
+       así querySelector encuentra #estado y #lista -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- CABECERA: título de la página. Cámbialo por el de tu temática -->
+  <header class="cabecera">
+    <h1>Mi colección</h1>
+    <p>Una selección cargada desde datos.json</p>
+  </header>
+
+  <main class="contenedor">
+    <!-- ESTADO: aquí JavaScript escribe "Cargando…", cuántos hay o el error.
+         aria-live hace que los lectores de pantalla lo anuncien -->
+    <p id="estado" class="estado" aria-live="polite"></p>
+
+    <!-- LISTA: empieza vacía. Las tarjetas se crean desde main.js -->
+    <section id="lista" class="rejilla" aria-label="Elementos"></section>
+  </main>
+
+  <footer class="pie">
+    <p>Hecho por Manuel Hurtado · Datos propios en formato JSON</p>
+  </footer>
+</body>
+</html>

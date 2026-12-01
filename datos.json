@@ -1,0 +1,80 @@
+[
+  {
+    "titulo": "Hollow Knight",
+    "año": 2017,
+    "genero": "Metroidvania",
+    "nota": 9.2,
+    "plataformas": [
+      "PC",
+      "Switch",
+      "PlayStation"
+    ]
+  },
+  {
+    "titulo": "Stardew Valley",
+    "año": 2016,
+    "genero": "Simulación",
+    "nota": 8.9,
+    "plataformas": [
+      "PC",
+      "Switch",
+      "Móvil"
+    ]
+  },
+  {
+    "titulo": "Celeste",
+    "año": 2018,
+    "genero": "Plataformas",
+    "nota": 9,
+    "plataformas": [
+      "PC",
+      "Switch",
+      "Xbox"
+    ]
+  },
+  {
+    "titulo": "Hades",
+    "año": 2020,
+    "genero": "Roguelike",
+    "nota": 9.3,
+    "plataformas": [
+      "PC",
+      "Switch",
+      "PlayStation",
+      "Xbox"
+    ]
+  },
+  {
+    "titulo": "Gris",
+    "año": 2018,
+    "genero": "Aventura",
+    "nota": 8.4,
+    "plataformas": [
+      "PC",
+      "Switch",
+      "Móvil"
+    ]
+  },
+  {
+    "titulo": "Tunic",
+    "año": 2022,
+    "genero": "Acción y aventura",
+    "nota": 8.6,
+    "plataformas": [
+      "PC",
+      "Xbox",
+      "Switch"
+    ]
+  },
+  {
+    "titulo": "Valorant",
+    "año": 2019,
+    "genero": "First Person Shooter",
+    "nota": 8,
+    "plataformas": [
+      "PC",
+      "Playstation 5",
+      "Xbox series X|S"
+    ]
+  }
+]
